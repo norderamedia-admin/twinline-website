@@ -81,8 +81,10 @@ header .btn{min-height:44px;padding:0 18px;font-size:12px}
 .hero .bg{position:absolute;inset:0;background:url(img/studio.jpg) center/cover;filter:contrast(1.15) saturate(.7) brightness(.45) blur(1px);transform:scale(1.05)}
 .hero .bg::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 70% 40%,rgba(255,46,166,.25),transparent 60%),linear-gradient(90deg,#000 15%,rgba(0,0,0,.55) 55%,rgba(0,0,0,.2)),repeating-linear-gradient(0deg,rgba(0,0,0,.25) 0 1px,transparent 1px 3px)}
 .hero .w{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:40px;align-items:center;width:100%;padding-block:70px}
-.hero h1{font-size:clamp(64px,11.5vw,176px);line-height:.84;margin:0 0 26px}
-.hero h1 .l2{display:block;padding-left:.5em}
+.hero h1{font-size:clamp(54px,8.6vw,150px);line-height:.9;margin:0 0 26px}
+.hero h1>span{display:block;white-space:nowrap;padding-bottom:.04em}
+.hero h1 .l2{padding-left:.5em}
+.hero h1 em{display:block;margin-top:.12em}
 .hero h1 em{font:italic 400 .62em "Instrument Serif",serif;text-transform:none;color:var(--pk);text-shadow:0 0 40px rgba(255,46,166,.6)}
 .hero .sub{display:flex;flex-wrap:wrap;gap:10px 22px;font:600 13px Inter,sans-serif;text-transform:uppercase;letter-spacing:.14em;color:#ddd;margin-bottom:34px}
 .hero .sub span::before{content:"✦ ";color:var(--pk)}
