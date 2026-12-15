@@ -186,6 +186,7 @@ document.getElementById('fins').innerHTML=f.map(([n,d,bg])=>`<div class="cell"><
   </div>
   <div class="wm" aria-hidden="true">TWINLINE</div>
 </footer>
+<link rel="stylesheet" href="css/fx.css">
 <script>
 {
 const bg=document.getElementById('burger'),mn=document.getElementById('mnav');
@@ -194,5 +195,6 @@ mn.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mn.classList
 document.querySelectorAll('table.cmp').forEach(t=>{const h=[...t.tHead.rows[0].cells].map(c=>c.textContent);[...t.tBodies[0].rows].forEach(r=>[...r.cells].forEach((c,i)=>{if(c.tagName==='TD')c.dataset.l=h[i]}))});
 }
 </script>
+<script src="js/fx.js"></script>
 </body>
 </html>
