@@ -629,7 +629,7 @@ const draw=()=>{if(!B)return;const [r,g,b]=hex(colors[ci][1]),[k,o,sp]=FP[fi],d=
     if(gl>0){const f=1-d*gl;R*=f;G*=f;Bb*=f}
     od[i]=R;od[i+1]=G;od[i+2]=Bb;od[i+3]=255}
   cx.putImageData(out,0,0)};
-Promise.all([ld('img/car-side.jpg'),ld('img/car-mask.png')]).then(([a,m])=>{
+Promise.all([ld('img/car-side.jpg?v=3'),ld('img/car-mask.png?v=3')]).then(([a,m])=>{
   cx.drawImage(m,0,0);M=cx.getImageData(0,0,1230,510).data;cx.drawImage(a,0,0);const im=cx.getImageData(0,0,1230,510);B=im.data.slice();out=im;
   cv.style.display='block';$('#carsvg').style.display='none';draw();}).catch(()=>{});
 sw.addEventListener('click',()=>requestAnimationFrame(draw));fin.addEventListener('click',()=>requestAnimationFrame(draw));vlt.addEventListener('click',()=>requestAnimationFrame(draw));
